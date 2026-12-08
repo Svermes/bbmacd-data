@@ -1,9 +1,9 @@
 {
   "source_repo": "Svermes/bbmacd-scanner",
   "source_path": "data/history.csv",
-  "source_blob_sha": "7cb854cc7bb7a8d36460d6df531c984847db2561",
-  "source_commit": "e55d191fd1a5edfc8f9e17004d1411e5fb396c87",
-  "generated_at": "2026-12-07T23:14:08.675Z",
+  "source_blob_sha": "1225a46a2caa38a5818e901ccf1e9812ac6e0fac",
+  "source_commit": "4f97de1dab33ef607624ccf65d0243bb0c572a5f",
+  "generated_at": "2026-12-08T23:13:53.821Z",
   "price_precision": "2dp (rounded from float64; volume unchanged)",
   "columns": [
     "date",
@@ -17,15 +17,15 @@
   "symbols": 520,
   "full": {
     "file": "history.csv",
-    "rows": 712380,
+    "rows": 712883,
     "first_date": "2021-05-24",
-    "last_date": "2026-12-07"
+    "last_date": "2026-12-08"
   },
   "recent": {
     "file": "history_recent.csv",
-    "rows": 154225,
-    "first_date": "2025-09-29",
-    "last_date": "2026-12-07",
+    "rows": 154212,
+    "first_date": "2025-09-30",
+    "last_date": "2026-12-08",
     "window_trading_days": 300
   }
 }
